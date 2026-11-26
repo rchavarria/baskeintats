@@ -8,6 +8,7 @@ export const game_2026_11_22_alcorcon: AdvancedGame = AdvancedGameSchema.parse({
   type: "advanced-game",
   season: "2026-27",
   date: "2026-11-22T10:30:00Z",
+  favorite: true,
 
   competition: {
     name: "Liga Ahorramás - Cadete - Oro",
