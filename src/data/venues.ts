@@ -253,6 +253,11 @@ const venuesList: Venue[] = [
     maps: "https://maps.app.goo.gl/LJYT4vWdCPpU7MTh6",
   },
   {
+    id: "retamar",
+    name: "RETAMAR, PABELLON COLEGIO",
+    maps: "https://maps.app.goo.gl/ne1it3mcyTW71XcB8",
+  },
+  {
     id: "rubielos",
     name: "Pabellón Municipal de Rubielos de Mora",
     maps: "https://maps.app.goo.gl/xJY19tZfk9JZoCtz8",
