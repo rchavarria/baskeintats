@@ -68,6 +68,16 @@ const venuesList: Venue[] = [
     maps: "https://maps.app.goo.gl/NL1Ss1cHx6ePvxAM8",
   },
   {
+    id: "cartagena",
+    name: "Pabellón Municipal de Deportes de Cartagena",
+    maps: "https://maps.app.goo.gl/RPfR1yvc7bjbApEAA",
+  },
+  {
+    id: "cartagena-palacio",
+    name: "Palacio de Deportes de Cartagena",
+    maps: "https://maps.app.goo.gl/NN8uiZRn1J5rstGy5",
+  },
+  {
     id: "ceip-san-jose",
     name: "CEIP San José",
     maps: "https://maps.app.goo.gl/aCQ6brmapSkCopko7",
@@ -266,6 +276,11 @@ const venuesList: Venue[] = [
     id: "san-agustin",
     name: "Polideportivo San Agustín, Zaragoza",
     maps: "https://maps.app.goo.gl/9DTopGuwRh6sRjGw7",
+  },
+  {
+    id: "san-javier",
+    name: "Pabellón Universitario Santiago de la Ribera, San Javier, Murcia",
+    maps: "https://maps.app.goo.gl/uKTwuqT5nS5yPsKq6",
   },
   {
     id: "sba-arena",
