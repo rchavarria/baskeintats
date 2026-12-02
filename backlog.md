@@ -1,5 +1,6 @@
 # Backlog
 
+- 📹 falta video del partido oro, fase 1, j9, laso, tiene que venir de Rprz
 - 🤸‍♂️ pasar los highlights de xbotgo a timestamps del video contra Alcorcón
 - 🤸‍♂️ pasar los highlights de xbotgo a timestamps del video contra Torrelodones
 - 📹 falta video del partido oro, fase 3, j1, torrelodones
