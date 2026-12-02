@@ -281,6 +281,7 @@ import { game_2026_11_15_torrejon } from "./games/2026-11-15-torrejon.ts";
 import { game_2026_11_15_torrelodones } from "./games/2026-11-15-torrelodones.ts";
 import { game_2026_11_22_alcorcon } from "./games/2026-11-22-alcorcon.ts";
 import { game_2026_11_22_san_jorge } from "./games/2026-11-22-san-jorge.ts";
+import { announcement_2026_11_27_cesa_calendar } from "./games/2026-11-27-announcement-cesa-calendar.ts";
 import { game_2026_11_29_laso } from "./games/2026-11-29-laso.ts";
 
 type EventItem =
@@ -295,6 +296,7 @@ type EventItem =
 export function getEvents(): EventItem[] {
   const events: EventItem[] = [
     game_2026_11_29_laso,
+    announcement_2026_11_27_cesa_calendar,
     game_2026_11_22_san_jorge,
     game_2026_11_22_alcorcon,
     game_2026_11_15_torrejon,
