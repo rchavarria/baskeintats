@@ -43,6 +43,7 @@ import { announcement_2026_07_06_pindown_camp } from "../data/games/2026-07-06-p
 import { announcement_2026_08_24_season_start } from "../data/games/2026-08-24-announcement-season-start.ts";
 import { announcement_2026_10_06_fbm } from "../data/games/2026-10-06-convocatoria-fbm.ts";
 import { announcement_2026_10_26_fbm } from "../data/games/2026-10-26-convocatoria-fbm.ts";
+import { announcement_2026_11_27_cesa_calendar } from "../data/games/2026-11-27-announcement-cesa-calendar.ts";
 import { AnnouncementDetailPage } from "./AnnouncementDetailPage";
 
 function renderWithRoute(announcementId: string) {
@@ -105,6 +106,7 @@ describe("AnnouncementDetailPage", () => {
   });
 
   it.each([
+    announcement_2026_11_27_cesa_calendar,
     announcement_2026_10_26_fbm,
     announcement_2026_10_06_fbm,
     announcement_2026_08_24_season_start,
