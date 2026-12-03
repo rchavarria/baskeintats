@@ -84,6 +84,7 @@ import { game_2026_11_15_torrelodones } from "../../data/games/2026-11-15-torrel
 import { game_2026_11_22_alcorcon } from "../../data/games/2026-11-22-alcorcon.ts";
 import { game_2026_11_22_san_jorge } from "../../data/games/2026-11-22-san-jorge.ts";
 import { game_2026_11_29_laso } from "../../data/games/2026-11-29-laso.ts";
+import { game_2026_12_03_zentro } from "../../data/games/2026-12-03-zentro.ts";
 import type { Game } from "../../model/GameSchema";
 import { GameCard } from "./GameCard";
 
@@ -165,6 +166,7 @@ describe("GameCard", () => {
     [game_2026_11_22_alcorcon],
     [game_2026_11_22_san_jorge],
     [game_2026_11_29_laso],
+    [game_2026_12_03_zentro],
   ])("renders S2026/27 game to the game card", (game) => {
     renderWithRouter(<GameCard game={game} />);
 
