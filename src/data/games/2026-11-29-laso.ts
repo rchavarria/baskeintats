@@ -23,13 +23,13 @@ export const game_2026_11_29_laso: AdvancedGame = AdvancedGameSchema.parse({
     club: teams.laso,
     category: "U16M",
     opponent: true,
-    scores: [0, 0, 0, 0],
+    scores: [24, 18, 24, 21],
   },
 
   away: {
     club: teams.alcobendas,
     category: "U16M",
-    scores: [0, 0, 0, 0],
+    scores: [16, 10, 19, 22],
   },
 
   playerStats: EmptyAdvancedPlayerStats,
