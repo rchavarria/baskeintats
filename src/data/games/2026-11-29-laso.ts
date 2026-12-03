@@ -1,6 +1,6 @@
 import type { AdvancedGame } from "../../model/GameSchema.ts";
 import { AdvancedGameSchema } from "../../model/GameSchema.ts";
-import { EmptyPlayerStats } from "../../model/PlayerSchema.ts";
+import { EmptyAdvancedPlayerStats } from "../../model/PlayerSchema.ts";
 import { teams } from "../teams.ts";
 import { venues } from "../venues.ts";
 
@@ -32,7 +32,7 @@ export const game_2026_11_29_laso: AdvancedGame = AdvancedGameSchema.parse({
     scores: [0, 0, 0, 0],
   },
 
-  playerStats: EmptyPlayerStats,
+  playerStats: EmptyAdvancedPlayerStats,
 
   videos: {
     // TODO: a la espera de conseguir el video de Rprz
