@@ -183,6 +183,11 @@ const venuesList: Venue[] = [
     maps: "https://maps.app.goo.gl/szzVTzpt7gBbGPQy5",
   },
   {
+    id: "iscar",
+    name: "Polideportivo Municipal de Íscar",
+    maps: "https://maps.app.goo.gl/L5ipVxRzErDiWZVB6",
+  },
+  {
     id: "leganes",
     name: "Pabellón Carlos Sastre",
     maps: "https://maps.app.goo.gl/6BLGpmu3GxpZcSSX7",
