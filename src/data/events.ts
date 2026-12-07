@@ -2,6 +2,7 @@ import type { Announcement } from "../model/AnnouncementSchema.ts";
 import type { AdvancedGame, FriendlyGame, Game, ScheduledGame } from "../model/GameSchema.ts";
 import type { Scouting } from "../model/ScoutingSchema.ts";
 import type { Stats } from "../model/StatsSchema.ts";
+import { announcement_2026_12_04_fbm } from "./data/games/2026-12-04-convocatoria-fbm.ts";
 import { announcement_2023_09_01_comienzo_temporada } from "./games/2023-09-01-comienzo-temporada.ts";
 import { game_2023_09_24_leganes } from "./games/2023-09-24-leganes.ts";
 import { game_2023_10_01_rozas } from "./games/2023-10-01-rozas.ts";
@@ -298,6 +299,7 @@ type EventItem =
 export function getEvents(): EventItem[] {
   const events: EventItem[] = [
     announcement_2026_12_04_iscar_xxix,
+    announcement_2026_12_04_fbm,
     game_2026_12_03_zentro,
     game_2026_11_29_laso,
     announcement_2026_11_27_cesa_calendar,
