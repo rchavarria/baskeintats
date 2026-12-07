@@ -165,8 +165,8 @@ describe("AnnouncementCard", () => {
   });
 
   it.each([
-    announcement_2026_12_04_iscar_xxix,
     announcement_2026_12_04_fbm,
+    announcement_2026_12_04_iscar_xxix,
     announcement_2026_11_27_cesa_calendar,
     announcement_2026_10_26_fbm,
     announcement_2026_10_06_fbm,
