@@ -15,7 +15,7 @@ export const announcement_2026_10_26_fbm: Announcement = AnnouncementSchema.pars
   venue: venues["caja-magica"],
 
   description: [
-    "Segunda convocatoria para preparar el Campeonato de España de Selecciones Autonómicas 2027.",
+    "Segunda convocatoria para preparar el Campeonato de España de Selecciones Autonómicas 2027",
     "Todo sigue apuntando a que el campeonato será en Murcia, pero no está confirmado oficialmente.",
     "De los anteriormente convocados, cortan a 17, siguen 18 y añaden a uno.",
     "La convocatoria son tres entrenamientos, empezando el jueves, culminando el domingo con un partido amistoso (oponente a confirmar).",
