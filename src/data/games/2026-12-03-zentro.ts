@@ -65,15 +65,11 @@ export const game_2026_12_03_zentro: AdvancedGame = AdvancedGameSchema.parse({
   },
 
   videos: {
-    official: "https://youtu.be/official",
+    official: "https://youtu.be/ZRRv3qAQXsc",
     others: [
       {
-        label: "Canal Pou",
-        url: "https://youtu.be/pou",
-      },
-      {
-        label: "Canal CBA/Zilberman",
-        url: "https://youtu.be/cba",
+        label: "Canal CBA",
+        url: "https://youtu.be/wm_a2OcNZLs",
       },
     ],
   },
