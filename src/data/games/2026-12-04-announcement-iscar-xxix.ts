@@ -30,7 +30,7 @@ export const announcement_2026_12_04_iscar_xxix: Announcement = AnnouncementSche
       date: "2026-12-06T19:15:00Z",
     },
     {
-      label: "Final / 3-4 Puesto / 5-6 Puesto",
+      label: "Final vs. Italia",
       date: "2026-12-07T18:15:00Z",
     },
   ],
@@ -53,7 +53,7 @@ export const announcement_2026_12_04_iscar_xxix: Announcement = AnnouncementSche
     },
     {
       type: "video",
-      label: "Final",
+      label: "Final: España vs. Italia",
       url: "https://www.youtube.com/live/bk7tp2bVpQg?si=UmvaEd2mOBpHgIsa",
     },
     {
