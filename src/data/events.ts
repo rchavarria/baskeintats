@@ -286,6 +286,7 @@ import { game_2026_11_29_laso } from "./games/2026-11-29-laso.ts";
 import { game_2026_12_03_zentro } from "./games/2026-12-03-zentro.ts";
 import { announcement_2026_12_04_iscar_xxix } from "./games/2026-12-04-announcement-iscar-xxix.ts";
 import { announcement_2026_12_04_fbm } from "./games/2026-12-04-convocatoria-fbm.ts";
+import { announcement_2026_12_09_torneo_ibercaja } from "./games/2026-12-09-torneo-ibercaja.ts";
 
 type EventItem =
   | Announcement
@@ -298,6 +299,7 @@ type EventItem =
 
 export function getEvents(): EventItem[] {
   const events: EventItem[] = [
+    announcement_2026_12_09_torneo_ibercaja,
     announcement_2026_12_04_fbm,
     announcement_2026_12_04_iscar_xxix,
     game_2026_12_03_zentro,
