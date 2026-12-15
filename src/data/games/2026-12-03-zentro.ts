@@ -88,8 +88,8 @@ export const game_2026_12_03_zentro: AdvancedGame = AdvancedGameSchema.parse({
   references: [
     {
       type: "photo",
-      label: "Fotos del mes de noviembre",
-      url: "https://www.flickr.com/photos/fbmadrid/albums/72177720336815217",
+      label: "Fotos del mes de diciembre",
+      url: "https://www.flickr.com/photos/fbmadrid/albums/72177720337408738/",
     },
     {
       type: "document",
@@ -103,12 +103,12 @@ export const game_2026_12_03_zentro: AdvancedGame = AdvancedGameSchema.parse({
     {
       type: "article",
       label: "Previa de la jornada",
-      url: "https://fbm.es/previa",
+      url: "https://www.fbm.es/noticia-104-13661/la-primera-fase-de-la-liga-ahorramas-llega-a-su-fin",
     },
     {
       type: "article",
       label: "Crónica de la jornada",
-      url: "https://fbm.es/cronica",
+      url: "https://www.fbm.es/noticia-104-13676/la-%C3%BAltima-jornada-del-a%C3%B1o-corona-a-los-mejores-de-la-primera-fase",
     },
   ],
 });
