@@ -53,5 +53,10 @@ export const announcement_2026_11_27_cesa_calendar: Announcement = AnnouncementS
       label: "Anuncio en Twitter",
       url: "https://x.com/FBMadrid/status/2126334393539068396",
     },
+    {
+      type: "article",
+      label: "De la Asociación de Entrenadores AEEB",
+      url: "https://www.aeeb.es/el-campeonato-de-espana-infantil-y-cadete-el-regalo-de-reyes-del-baloncesto-de-formacion/",
+    },
   ],
 });
