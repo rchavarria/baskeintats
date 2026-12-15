@@ -66,5 +66,10 @@ export const announcement_2026_12_04_iscar_xxix: Announcement = AnnouncementSche
       label: "FEB: Presentado el Torneo Internacional de Íscar 2026",
       url: "https://www.feb.es/2026/12/1/baloncesto/presentado-torneo-internacional-iscar-2026/106651.aspx",
     },
+    {
+      type: "article",
+      label: "FEB: Crónica: Campeones en Íscar con buenas sensaciones",
+      url: "https://www.feb.es/2026/12/8/baloncesto/campeones-iscar-con-buenas-sensaciones/106695.aspx",
+    },
   ],
 });
