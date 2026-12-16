@@ -1,5 +1,7 @@
 # Backlog
 
+- apuntar timestamps de apariciones en los partidos de la sele
+- partidos de la sele, poner como carátula la foto de la selección
 - 🤸‍♂️ pasar los highlights de xbotgo a timestamps del video contra Alcorcón
 - 📹 falta video del partido oro, fase 1, j9, laso, tiene que venir de Rprz
 - 📹 falta video del partido S56, cadete, oro, fase 3, j1, torrelodones
