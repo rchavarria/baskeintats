@@ -292,6 +292,13 @@ const teamList: Team[] = [
     venue: venues["sba-arena"],
   },
   {
+    id: "seleccion-andalucia",
+    name: "Selección de Andalucía",
+    logo: `${basename}/logos/andalucia.png`,
+    web: "https://www.andaluzabaloncesto.org",
+    venue: venues.default,
+  },
+  {
     id: "seleccion-aragon",
     name: "Selección de Aragón",
     logo: `${basename}/logos/aragon.png`,
