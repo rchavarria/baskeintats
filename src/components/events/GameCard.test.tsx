@@ -85,6 +85,8 @@ import { game_2026_11_22_alcorcon } from "../../data/games/2026-11-22-alcorcon.t
 import { game_2026_11_22_san_jorge } from "../../data/games/2026-11-22-san-jorge.ts";
 import { game_2026_11_29_laso } from "../../data/games/2026-11-29-laso.ts";
 import { game_2026_12_03_zentro } from "../../data/games/2026-12-03-zentro.ts";
+import { game_2026_12_12_seleccion_andalucia } from "../../data/games/2026-12-12-seleccion-andalucia.ts";
+import { game_2026_12_13_seleccion_andalucia } from "../../data/games/2026-12-13-seleccion-andalucia.ts";
 import type { Game } from "../../model/GameSchema";
 import { GameCard } from "./GameCard";
 
@@ -167,6 +169,8 @@ describe("GameCard", () => {
     [game_2026_11_22_san_jorge],
     [game_2026_11_29_laso],
     [game_2026_12_03_zentro],
+    [game_2026_12_12_seleccion_andalucia],
+    [game_2026_12_13_seleccion_andalucia],
   ])("renders S2026/27 game to the game card", (game) => {
     renderWithRouter(<GameCard game={game} />);
 
