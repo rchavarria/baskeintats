@@ -1,13 +1,8 @@
 # Backlog
 
-- 🤸‍♂️ partido de oro, f1, g2, j10
-  - video
-  - link a fotos del mes de diciembre
-  - previa
-  - crónica
-- 📹 falta video del partido oro, fase 1, j9, laso, tiene que venir de Rprz
 - 🤸‍♂️ pasar los highlights de xbotgo a timestamps del video contra Alcorcón
-- 📹 falta video del partido oro, fase 3, j1, torrelodones
+- 📹 falta video del partido oro, fase 1, j9, laso, tiene que venir de Rprz
+- 📹 falta video del partido S56, cadete, oro, fase 3, j1, torrelodones
 - 🤸‍♂️ en los scoutings, o incluso en los partidos, amistosos o no, poder añadir datos sobre el roster de ambos equipos
 - code splitting: separar datos de partidos por temporada usando dynamic import() para reducir el bundle principal (~374 KB). Cargar la temporada actual de forma estática y las anteriores bajo demanda. Crear un barrel por temporada (season-2023-24.ts, season-2024-25.ts, season-2025-26.ts) y hacer getEvents asíncrono con estado de loading.
 - 💄 Probar qué tal le sienta a la UI la fuente "Confortaa", inspirada en la fuente de los títulos de [esta web](https://everwildoutdoors.com/scotland-rules-swift-bricks-to-be-mandatory-in-all-new-buildings/)
