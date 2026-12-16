@@ -1,5 +1,6 @@
 # Backlog
 
+- estadísticas de la primera fase, ya concluída
 - apuntar timestamps de apariciones en los partidos de la sele
 - partidos de la sele, poner como carátula la foto de la selección
 - 🤸‍♂️ pasar los highlights de xbotgo a timestamps del video contra Alcorcón
