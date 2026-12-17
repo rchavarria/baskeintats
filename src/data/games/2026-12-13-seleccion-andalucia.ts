@@ -86,19 +86,19 @@ export const game_2026_12_13_seleccion_andalucia: AdvancedGame = AdvancedGameSch
 
   references: [
     {
-      type: "article",
-      label: "xxx",
-      url: "https://www.fbm.es/noticia-",
+      type: "social-media",
+      label: "Anuncio del resumen",
+      url: "https://x.com/FBMadrid/status/2132075745732354460?s=09",
+    },
+    {
+      type: "social-media",
+      label: "Resultados",
+      url: "https://x.com/FBMadrid/status/2131862251996893218",
     },
     {
       type: "article",
       label: "Crónica",
       url: "https://fbm.es/noticia-123-13664/un-examen-de-m%C3%A1xima-exigencia",
-    },
-    {
-      type: "photo",
-      label: "xxx",
-      url: "https://www.flickr.com/photos/fbmadrid/-",
     },
   ],
 });

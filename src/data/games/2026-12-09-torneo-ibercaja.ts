@@ -44,5 +44,15 @@ export const announcement_2026_12_09_torneo_ibercaja: Announcement = Announcemen
       label: "Primeros ensayos para las selecciones",
       url: "https://www.fbm.es/noticia-88-13660/primeros-ensayos-para-las-selecciones",
     },
+    {
+      type: "social-media",
+      label: "Crónica de la Federación Andaluza de Baloncesto",
+      url: "https://x.com/FAB_Andaluza/status/2132460365200207972",
+    },
+    {
+      type: "photo",
+      label: "Fotos del torneo",
+      url: "https://www.flickr.com/photos/fbmadrid/55705014023/in/album-72177720337192976",
+    },
   ],
 });

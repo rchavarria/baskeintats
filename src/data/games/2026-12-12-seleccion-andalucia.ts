@@ -86,14 +86,14 @@ export const game_2026_12_12_seleccion_andalucia: AdvancedGame = AdvancedGameSch
 
   references: [
     {
-      type: "article",
-      label: "xxx",
-      url: "https://www.fbm.es/noticia-",
+      type: "social-media",
+      label: "Arranca el torneo",
+      url: "https://x.com/FBMadrid/status/2131818054866677894",
     },
     {
       type: "photo",
-      label: "xxx",
-      url: "https://www.flickr.com/photos/fbmadrid/-",
+      label: "Fotos del torneo",
+      url: "https://www.flickr.com/photos/fbmadrid/55705014023/in/album-72177720337192976",
     },
   ],
 });
