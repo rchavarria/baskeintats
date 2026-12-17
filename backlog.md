@@ -1,6 +1,5 @@
 # Backlog
 
-- estadísticas de la primera fase, ya concluída
 - apuntar timestamps de apariciones en los partidos de la sele
 - partidos de la sele
   - video: poner como carátula la foto de la selección
@@ -19,6 +18,8 @@
 
 ## Done
 
+- 2026-12-17: partidos de la sele
+- 2026-12-17: estadísticas de la primera fase, ya concluída
 - 2026-12-04: 🤸‍♂️ pasar los highlights de xbotgo a timestamps del video contra Torrelodones
 - 2026-11-16: depurar los logos, quedarme solo con los _transparentes_, pero quitándoles el sufijo ese
 - 2026-11-13: mostrar marcador por cuartos, y si hay prórroga, mostrarla como "OT" o "PR", y mostrar el marcador de la prórroga
