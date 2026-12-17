@@ -23,6 +23,7 @@ import { stat_2025_12_22_torneo_teruel } from "../../data/games/2025-12-22-stat-
 import { stat_2026_03_23_liga_plata_f2_gb } from "../../data/games/2026-03-23-stat-liga-plata-f2-gb.ts";
 import { stat_2026_03_23_liga_plata_f2_gd } from "../../data/games/2026-03-23-stat-liga-plata-f2-gd.ts";
 import { stat_2026_12_14_cadete_f1_g2 } from "../../data/games/2026-12-14-stat-cadete-f1-g2.ts";
+import { stat_2026_12_14_junior_f1_g1 } from "../../data/games/2026-12-14-stat-junior-f1-g1.ts";
 import { StatsCard } from "./StatsCard";
 
 function renderWithRouter(ui: React.ReactElement) {
@@ -122,7 +123,7 @@ function makeAdvancedGame(
 }
 
 describe("StatsCard", () => {
-  it.each([[stat_2026_12_14_cadete_f1_g2]])(
+  it.each([[stat_2026_12_14_junior_f1_g1], [stat_2026_12_14_cadete_f1_g2]])(
     "renders 2026-27 season stats metadata without linking to a detail page",
     (stats) => {
       const { container } = renderWithRouter(<StatsCard stats={stats} />);
