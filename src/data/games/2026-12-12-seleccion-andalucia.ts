@@ -66,7 +66,12 @@ export const game_2026_12_12_seleccion_andalucia: AdvancedGame = AdvancedGameSch
 
   videos: {
     official: "https://youtu.be/EY4eKE9pJqA",
-    others: [],
+    others: [
+      {
+        label: "En directo",
+        url: "https://youtu.be/6eJG0xrAMxI",
+      },
+    ],
   },
 
   recap: {
