@@ -47,6 +47,7 @@ import { announcement_2026_11_27_cesa_calendar } from "../data/games/2026-11-27-
 import { announcement_2026_12_04_iscar_xxix } from "../data/games/2026-12-04-announcement-iscar-xxix.ts";
 import { announcement_2026_12_04_fbm } from "../data/games/2026-12-04-convocatoria-fbm.ts";
 import { announcement_2026_12_09_torneo_ibercaja } from "../data/games/2026-12-09-torneo-ibercaja.ts";
+import { announcement_2026_12_16_fbm } from "../data/games/2026-12-16-convocatoria-fbm.ts";
 import { AnnouncementDetailPage } from "./AnnouncementDetailPage";
 
 function renderWithRoute(announcementId: string) {
@@ -109,6 +110,7 @@ describe("AnnouncementDetailPage", () => {
   });
 
   it.each([
+    announcement_2026_12_16_fbm,
     announcement_2026_12_09_torneo_ibercaja,
     announcement_2026_12_04_fbm,
     announcement_2026_12_04_iscar_xxix,
