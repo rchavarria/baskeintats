@@ -1,8 +1,5 @@
 # Backlog
 
-- añadir anuncio, ya no estamos en la sele
-  - enlace a la sele de cataluña
-  - enlace a la sele de valencia
 - estadísticas de la primera fase, ya concluída
 - apuntar timestamps de apariciones en los partidos de la sele
 - partidos de la sele
