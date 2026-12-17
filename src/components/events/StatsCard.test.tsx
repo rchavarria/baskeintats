@@ -122,14 +122,34 @@ function makeAdvancedGame(
 }
 
 describe("StatsCard", () => {
+  it.each([[stat_2026_12_14_cadete_f1_g2]])(
+    "renders 2026-27 season stats metadata without linking to a detail page",
+    (stats) => {
+      const { container } = renderWithRouter(<StatsCard stats={stats} />);
+
+      expect(screen.getByText(stats.title)).toBeInTheDocument();
+      expect(screen.getByText(stats.category)).toBeInTheDocument();
+      expect(container.querySelector('a[href*="/stats/"]')).toBeNull();
+    },
+  );
+
   it.each([
-    [stat_2026_12_14_cadete_f1_g2],
     [stat_2026_03_23_liga_plata_f2_gd],
     [stat_2026_03_23_liga_plata_f2_gb],
     [stat_2025_12_22_torneo_teruel],
     [stat_2025_12_15_liga_oro_f1_g1],
     [stat_2025_12_15_liga_plata_f1_g4],
     [stat_2025_11_23_torneo_fll],
+  ])("renders 2025-26 season stats metadata without linking to a detail page", (stats) => {
+    const { container } = renderWithRouter(<StatsCard stats={stats} />);
+
+    expect(screen.getByText(stats.title)).toBeInTheDocument();
+    expect(screen.getByText(stats.category)).toBeInTheDocument();
+    expect(container.querySelector('a[href*="/stats/"]')).toBeNull();
+    // expect(screen.getByText(/23.*de.*noviembre.*de.*2025/i)).toBeInTheDocument();
+  });
+
+  it.each([
     [stat_2025_06_09_cec],
     [stat_2025_05_19_league_gold_final],
     [stat_2025_04_20_mhl_zaragoza],
@@ -138,6 +158,15 @@ describe("StatsCard", () => {
     [stat_2024_12_16_league_gold_f1],
     [stat_2024_11_24_torneo_fll],
     [stat_2024_09_08_torneig_nord],
+  ])("renders 2024-25 season stats metadata without linking to a detail page", (stats) => {
+    const { container } = renderWithRouter(<StatsCard stats={stats} />);
+
+    expect(screen.getByText(stats.title)).toBeInTheDocument();
+    expect(screen.getByText(stats.category)).toBeInTheDocument();
+    expect(container.querySelector('a[href*="/stats/"]')).toBeNull();
+  });
+
+  it.each([
     [stat_2024_06_09_liga_gold_f3],
     [stat_2024_06_09_liga_bronze_f3],
     [stat_2024_05_05_salou],
@@ -145,13 +174,12 @@ describe("StatsCard", () => {
     [stat_2024_03_18_liga_silver_f2],
     [stat_2023_12_18_liga_gold_f1],
     [stat_2023_12_18_liga_bronze_f1],
-  ])("renders stats metadata without linking to a detail page", (stats) => {
+  ])("renders 2023-24 season stats metadata without linking to a detail page", (stats) => {
     const { container } = renderWithRouter(<StatsCard stats={stats} />);
 
     expect(screen.getByText(stats.title)).toBeInTheDocument();
     expect(screen.getByText(stats.category)).toBeInTheDocument();
     expect(container.querySelector('a[href*="/stats/"]')).toBeNull();
-    // expect(screen.getByText(/23.*de.*noviembre.*de.*2025/i)).toBeInTheDocument();
   });
 
   it("shows totals for 2PT, 3PT and FT with basic stats", () => {

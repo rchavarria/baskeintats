@@ -95,12 +95,13 @@ In `src/components/events/GameCard.test.tsx` (imports use `../../data/games/...`
 In `src/components/events/StatsCard.test.tsx` (imports use `../../data/games/...`):
 
 - Add the import next to the other stat imports, keeping chronological order
-- Add the constant, wrapped in an array (`[stat_2026_03_23_liga_plata_f2_gd],`), to the `it.each([...])` block
-  titled `"renders stats metadata without linking to a detail page"`. This list contains all seasons and is
-  sorted **newest first**, so insert it at the position that matches its date (usually the first element)
+- Add the constant, wrapped in an array (`[stat_2026_12_14_cadete_f1_g2],`), to the `it.each([...])` block of
+  its **season** (e.g. the one titled `"renders 2026-27 season stats metadata without linking to a detail
+  page"`). Seasons run from September to August and are determined by the file date. These lists are sorted
+  **newest first**, so insert it at the position that matches its date (usually the first element)
 
-For announcements and games, if no block exists for the event's season, create a new one following the same structure as
-the existing season blocks.
+If no block exists for the event's season, create a new one following the same structure as the existing
+season blocks.
 
 ### 4. Validate
 
