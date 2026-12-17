@@ -30,7 +30,7 @@ export const stat_2026_12_14_junior_f1_g1: Stats = StatsSchema.parse({
   ],
 
   description: [
-    "Estadísticas de los partidos jugados de la Liga Ahorramás, Junior, Oro, Fase 1, Groupo 1",
+    "Estadísticas de los partidos jugados de la Liga Ahorramás, Junior, Oro, Fase 1, Grupo 1",
     "😭 Tampoco pudo ser en junior",
     "Los demás equipos son muy, muy potentes",
     "Y los que podíamos haber ganado, no siempre lo hemos conseguido",

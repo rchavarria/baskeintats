@@ -32,7 +32,7 @@ export const stat_2026_12_14_cadete_f1_g2: Stats = StatsSchema.parse({
   ],
 
   description: [
-    "Estadísticas de los 10 partidos de la Liga Ahorramás, Oro, Fase 1, Groupo 2",
+    "Estadísticas de los 10 partidos de la Liga Ahorramás, Oro, Fase 1, Grupo 2",
     "😭 No pudo ser",
     "El inicio pintaba muy feo, pero hubo muchos partidos muy reñidos",
     "Se decidieron en los últimos minutos, donde ya estábamos muy cansados y nos faltó ese puntito de energía y ambición",

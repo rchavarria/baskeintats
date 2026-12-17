@@ -6,7 +6,7 @@ export const announcement_2026_12_09_torneo_ibercaja: Announcement = Announcemen
   id: "S67-torneo-ibercaja",
   type: "announcement",
   season: "2026-27",
-  date: "2025-12-09T00:00:00Z",
+  date: "2026-12-09T00:00:00Z",
 
   title: "Torneo Ibercaja Selecciones Autonómicas Cadetes",
   announcementType: "tournament",
