@@ -151,26 +151,26 @@ describe("GameCard", () => {
   });
 
   it.each([
-    [game_2026_09_20_sba],
-    [game_2026_09_26_torrelodones],
-    [game_2026_09_27_torrejon],
-    [game_2026_09_29_estudiantes],
-    [game_2026_10_04_alcorcon],
-    [game_2026_10_18_laso],
-    [game_2026_10_18_canoe],
-    [game_2026_10_25_real_madrid],
-    [game_2026_10_25_zentro],
-    [game_2026_11_07_canoe],
-    [game_2026_11_08_estudiantes],
-    [game_2026_11_08_sba],
-    [game_2026_11_15_torrelodones],
-    [game_2026_11_15_torrejon],
-    [game_2026_11_22_alcorcon],
-    [game_2026_11_22_san_jorge],
-    [game_2026_11_29_laso],
-    [game_2026_12_03_zentro],
-    [game_2026_12_12_seleccion_andalucia],
     [game_2026_12_13_seleccion_andalucia],
+    [game_2026_12_12_seleccion_andalucia],
+    [game_2026_12_03_zentro],
+    [game_2026_11_29_laso],
+    [game_2026_11_22_san_jorge],
+    [game_2026_11_22_alcorcon],
+    [game_2026_11_15_torrejon],
+    [game_2026_11_15_torrelodones],
+    [game_2026_11_08_sba],
+    [game_2026_11_08_estudiantes],
+    [game_2026_11_07_canoe],
+    [game_2026_10_25_zentro],
+    [game_2026_10_25_real_madrid],
+    [game_2026_10_18_canoe],
+    [game_2026_10_18_laso],
+    [game_2026_10_04_alcorcon],
+    [game_2026_09_29_estudiantes],
+    [game_2026_09_27_torrejon],
+    [game_2026_09_26_torrelodones],
+    [game_2026_09_20_sba],
   ])("renders S2026/27 game to the game card", (game) => {
     renderWithRouter(<GameCard game={game} />);
 
@@ -224,14 +224,14 @@ describe("GameCard", () => {
     [game_2024_05_05_rozas],
     [game_2024_05_04_salvador],
     [game_2024_05_03_humanitas],
+    [game_2024_04_28_parla],
+    [game_2024_04_13_alcala],
+    [game_2024_04_07_parla],
     [game_2024_03_31_fuenlabrada],
     [game_2024_03_30_sp_burgos],
     [game_2024_03_30_zaragoza],
     [game_2024_03_29_sp_burgos],
     [game_2024_03_28_moncayo],
-    [game_2024_04_07_parla],
-    [game_2024_04_13_alcala],
-    [game_2024_04_28_parla],
   ])("renders S2023/24 games to the game card", (game) => {
     renderWithRouter(<GameCard game={game} />);
 
@@ -292,17 +292,17 @@ describe("GameCard (friendly game)", () => {
   });
 
   it.each([
-    [game_2024_09_15_estudiantes],
-    [game_2024_10_19_ucam_murcia],
-    [game_2024_12_15_alcobendas],
-    [game_2025_07_31_dme_others],
-    [game_2025_08_01_dme_red_black],
-    [game_2025_09_06_rozas],
-    [game_2025_09_07_godella],
-    [game_2025_09_13_canoe],
-    [game_2025_09_18_distrito],
-    [game_2025_12_27_canarias],
     [game_2025_12_28_oporto],
+    [game_2025_12_27_canarias],
+    [game_2025_09_18_distrito],
+    [game_2025_09_13_canoe],
+    [game_2025_09_07_godella],
+    [game_2025_09_06_rozas],
+    [game_2025_08_01_dme_red_black],
+    [game_2025_07_31_dme_others],
+    [game_2024_12_15_alcobendas],
+    [game_2024_10_19_ucam_murcia],
+    [game_2024_09_15_estudiantes],
   ])("renders friendly games to the game card, 2025/26 season", (game) => {
     renderWithRouter(<GameCard game={game} />);
 
@@ -312,7 +312,7 @@ describe("GameCard (friendly game)", () => {
     expect(screen.getByText(game.away.club.name)).toBeInTheDocument();
   });
 
-  it.each([[game_2026_09_17_coslada, game_2026_11_01_seleccion]])(
+  it.each([[game_2026_09_17_coslada]])(
     "renders friendly games to the game card, 2026/27 season",
     (game) => {
       renderWithRouter(<GameCard game={game} />);
@@ -324,14 +324,15 @@ describe("GameCard (friendly game)", () => {
     },
   );
 
-  it.each([[game_2026_09_18_alcobendas_u22], [game_2026_09_23_alcobendas_2010]])(
-    "renders friendly games against our own club, to the game card, 2026/27 season",
-    (game) => {
-      renderWithRouter(<GameCard game={game} />);
+  it.each([
+    [game_2026_11_01_seleccion],
+    [game_2026_09_23_alcobendas_2010],
+    [game_2026_09_18_alcobendas_u22],
+  ])("renders friendly games against our own club, to the game card, 2026/27 season", (game) => {
+    renderWithRouter(<GameCard game={game} />);
 
-      expect(screen.getByText("🫂")).toBeInTheDocument();
-      expect(screen.getByText(new RegExp(game.competition.name))).toBeInTheDocument();
-      expect(screen.getAllByText(game.home.club.name)).toHaveLength(2);
-    },
-  );
+    expect(screen.getByText("🫂")).toBeInTheDocument();
+    expect(screen.getByText(new RegExp(game.competition.name))).toBeInTheDocument();
+    expect(screen.getAllByText(game.home.club.name)).toHaveLength(2);
+  });
 });

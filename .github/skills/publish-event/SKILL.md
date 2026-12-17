@@ -81,14 +81,15 @@ In `src/components/events/GameCard.test.tsx` (imports use `../../data/games/...`
 
 - Add the import next to the other game imports, keeping chronological order
 - Add the constant, wrapped in an array (`[game_2026_12_03_zentro],`), to the `it.each([...])` block that
-  matches its type and season. These lists are sorted **oldest first**, so append it at the position that
-  matches its date (usually the last element):
+  matches its type and season:
   - `"game"` / `"advanced-game"`: inside `describe("GameCard", ...)`, the block titled
-    `"renders S2026/27 game to the game card"` (or the one for its season)
+    `"renders S2026/27 game to the game card"` (or the one for its season). This list is sorted
+    **newest first**, so insert it at the position that matches its date (usually the first element)
   - `"friendly-game"`: inside `describe("GameCard (friendly game)", ...)`, the block titled
     `"renders friendly games to the game card, 2026/27 season"` (or the one for its season). If the friendly
     game is against our own club (both teams are the same club), use the block
-    `"renders friendly games against our own club, to the game card, ..."` instead
+    `"renders friendly games against our own club, to the game card, ..."` instead. These lists are also
+    sorted **newest first** (usually the first element)
 
 #### Stats
 
