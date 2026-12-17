@@ -273,7 +273,7 @@ import { game_2026_10_18_laso } from "./games/2026-10-18-laso.ts";
 import { game_2026_10_25_real_madrid } from "./games/2026-10-25-real-madrid.ts";
 import { game_2026_10_25_zentro } from "./games/2026-10-25-zentro.ts";
 import { announcement_2026_10_26_fbm } from "./games/2026-10-26-convocatoria-fbm.ts";
-import { game_2026_11_01 } from "./games/2026-11-01-seleccion.ts";
+import { game_2026_11_01_seleccion } from "./games/2026-11-01-seleccion.ts";
 import { game_2026_11_07_canoe } from "./games/2026-11-07-canoe.ts";
 import { game_2026_11_08_estudiantes } from "./games/2026-11-08-estudiantes.ts";
 import { game_2026_11_08_sba } from "./games/2026-11-08-sba.ts";
@@ -318,7 +318,7 @@ export function getEvents(): EventItem[] {
     game_2026_11_08_sba,
     game_2026_11_08_estudiantes,
     game_2026_11_07_canoe,
-    game_2026_11_01,
+    game_2026_11_01_seleccion,
     announcement_2026_10_26_fbm,
     game_2026_10_25_zentro,
     game_2026_10_25_real_madrid,

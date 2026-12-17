@@ -3,7 +3,7 @@ import { FriendlyGameSchema } from "../../model/GameSchema.ts";
 import { teams } from "../teams.ts";
 import { venues } from "../venues.ts";
 
-export const game_2026_11_01: FriendlyGame = FriendlyGameSchema.parse({
+export const game_2026_11_01_seleccion: FriendlyGame = FriendlyGameSchema.parse({
   id: "S67-amistoso-seleccion",
   type: "friendly-game",
   season: "2026-27",
