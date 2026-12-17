@@ -289,6 +289,7 @@ import { announcement_2026_12_04_fbm } from "./games/2026-12-04-convocatoria-fbm
 import { announcement_2026_12_09_torneo_ibercaja } from "./games/2026-12-09-torneo-ibercaja.ts";
 import { game_2026_12_12_seleccion_andalucia } from "./games/2026-12-12-seleccion-andalucia.ts";
 import { game_2026_12_13_seleccion_andalucia } from "./games/2026-12-13-seleccion-andalucia.ts";
+import { stat_2026_12_14_cadete_f1_g2 } from "./games/2026-12-14-stat-cadete-f1-g2.ts";
 import { announcement_2026_12_16_fbm } from "./games/2026-12-16-convocatoria-fbm.ts";
 
 type EventItem =
@@ -303,6 +304,7 @@ type EventItem =
 export function getEvents(): EventItem[] {
   const events: EventItem[] = [
     announcement_2026_12_16_fbm,
+    stat_2026_12_14_cadete_f1_g2,
     game_2026_12_13_seleccion_andalucia,
     game_2026_12_12_seleccion_andalucia,
     announcement_2026_12_09_torneo_ibercaja,
