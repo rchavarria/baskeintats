@@ -22,6 +22,7 @@ import { stat_2025_12_15_liga_plata_f1_g4 } from "../../data/games/2025-12-15-st
 import { stat_2025_12_22_torneo_teruel } from "../../data/games/2025-12-22-stat-torneo-teruel.ts";
 import { stat_2026_03_23_liga_plata_f2_gb } from "../../data/games/2026-03-23-stat-liga-plata-f2-gb.ts";
 import { stat_2026_03_23_liga_plata_f2_gd } from "../../data/games/2026-03-23-stat-liga-plata-f2-gd.ts";
+import { stat_2026_12_14_cadete_f1_g2 } from "../../data/games/2026-12-14-stat-cadete-f1-g2.ts";
 import { StatsCard } from "./StatsCard";
 
 function renderWithRouter(ui: React.ReactElement) {
@@ -122,6 +123,7 @@ function makeAdvancedGame(
 
 describe("StatsCard", () => {
   it.each([
+    [stat_2026_12_14_cadete_f1_g2],
     [stat_2026_03_23_liga_plata_f2_gd],
     [stat_2026_03_23_liga_plata_f2_gb],
     [stat_2025_12_22_torneo_teruel],
