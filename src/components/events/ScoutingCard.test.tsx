@@ -2,6 +2,7 @@ import { render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it } from "vitest";
 import { scouting_2026_07_16_example } from "../../data/games/2026-07-16-scouting-example.ts";
+import { scouting_2026_12_27_catalunya_madrid } from "../../data/games/2026-12-27-scouting-catalunya-madrid.ts";
 import type { Scouting } from "../../model/ScoutingSchema";
 import { ScoutingCard } from "./ScoutingCard";
 
@@ -94,10 +95,13 @@ describe("ScoutingCard", () => {
     expect(screen.getByText("🔍")).toBeInTheDocument();
   });
 
-  it.each([scouting_2026_07_16_example])("renders real example data without errors", (scouting) => {
-    renderWithRouter(<ScoutingCard scouting={scouting} />);
+  it.each([scouting_2026_12_27_catalunya_madrid, scouting_2026_07_16_example])(
+    "renders real example data without errors",
+    (scouting) => {
+      renderWithRouter(<ScoutingCard scouting={scouting} />);
 
-    expect(screen.getByText(scouting.title)).toBeInTheDocument();
-    expect(screen.getByText(scouting.category)).toBeInTheDocument();
-  });
+      expect(screen.getByText(scouting.title)).toBeInTheDocument();
+      expect(screen.getByText(scouting.category)).toBeInTheDocument();
+    },
+  );
 });

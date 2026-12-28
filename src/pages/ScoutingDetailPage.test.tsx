@@ -5,6 +5,7 @@ import { scouting_2026_07_12_spain_france } from "../data/games/2026-07-12-scout
 import { scouting_2026_07_16_example } from "../data/games/2026-07-16-scouting-example.ts";
 import { scouting_2026_07_23_spain_france } from "../data/games/2026-07-23-scouting-spain-france.ts";
 import { scouting_2026_08_14_spain_latvia } from "../data/games/2026-08-14-scouting-spain-latvia.ts";
+import { scouting_2026_12_27_catalunya_madrid } from "../data/games/2026-12-27-scouting-catalunya-madrid.ts";
 import { ScoutingDetailPage } from "./ScoutingDetailPage";
 
 function renderWithRoute(scoutingId: string) {
@@ -41,6 +42,7 @@ describe("ScoutingDetailPage", () => {
   });
 
   it.each([
+    scouting_2026_12_27_catalunya_madrid,
     scouting_2026_07_16_example,
     scouting_2026_07_12_spain_france,
     scouting_2026_07_23_spain_france,
