@@ -42,5 +42,15 @@ export const stat_2026_12_14_junior_f1_g1: Stats = StatsSchema.parse({
       label: "Playlist con los videos de la temporada",
       url: "https://www.youtube.com/playlist?list=PLW4ozstQEst8",
     },
+    {
+      type: "stats",
+      label: "Calendario de resultados de la fase",
+      url: "https://fbm.es/informes.aspx?delegacion=1&grupo=17494&informe=calendario",
+    },
+    {
+      type: "document",
+      label: "Clasificación después de la última jornada",
+      url: "https://fbm.es/informes.aspx?delegacion=1&grupo=17494&informe=resultados-clasificacion-proxima&ultima_jornada=110849&proxima_jornada=-1",
+    },
   ],
 });
