@@ -1,4 +1,5 @@
 import { Link, useParams } from "react-router-dom";
+import { ReferenceList } from "../components/events/ReferenceList.tsx";
 import { CategoryBadge } from "../components/ui/CategoryBadge.tsx";
 import { DateTimeDisplay } from "../components/ui/DateTimeDisplay.tsx";
 import { EmptyState } from "../components/ui/EmptyState";
@@ -101,6 +102,8 @@ export function ScoutingDetailPage() {
           </ol>
         </div>
       )}
+
+      <ReferenceList references={scouting.references} />
     </div>
   );
 }

@@ -23,6 +23,23 @@ describe("ScoutingDetailPage", () => {
     expect(screen.getByText(/scouting no encontrado/i)).toBeInTheDocument();
   });
 
+  it("renders scouting references", () => {
+    renderWithRoute(scouting_2026_12_27_catalunya_madrid.id);
+
+    expect(screen.getByRole("link", { name: /Estadísticas del partido/i })).toHaveAttribute(
+      "href",
+      "https://www.fbcv.es/competiciones/partido?id=79431",
+    );
+    expect(screen.getByRole("link", { name: /Página oficial del torneo/i })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /Imágenes del partido/i })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /Crónica del torneo/i })).toBeInTheDocument();
+  });
+
+  it("omits the references section when there are no references", () => {
+    renderWithRoute(scouting_2026_07_16_example.id);
+    expect(screen.queryByText(/Enlaces de interés/i)).not.toBeInTheDocument();
+  });
+
   it.each([
     scouting_2026_07_16_example,
     scouting_2026_07_12_spain_france,

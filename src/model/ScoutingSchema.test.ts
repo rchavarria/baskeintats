@@ -64,6 +64,16 @@ describe("ScoutingSchema", () => {
     expect(result.success).toBe(true);
   });
 
+  it("preserves valid references", () => {
+    const references = [{ type: "web", label: "Statistics", url: "https://example.com/stats" }];
+    expect(ScoutingSchema.parse({ ...base, references }).references).toEqual(references);
+  });
+
+  it("rejects invalid references", () => {
+    const references = [{ type: "web", label: "Statistics", url: "not-a-url" }];
+    expect(ScoutingSchema.safeParse({ ...base, references }).success).toBe(false);
+  });
+
   it("rejects a scouting with a clip with invalid start", () => {
     const bad = { ...base, clips: [{ start: "1:60", description: "x", type: "good-play" }] };
     expect(ScoutingSchema.safeParse(bad).success).toBe(false);

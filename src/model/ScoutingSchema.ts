@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { CategorySchema } from "./CategorySchema.ts";
+import { ReferenceSchema } from "./ReferenceSchema.ts";
 
 // "m:ss", "mm:ss" or "h:mm:ss"
 const timestampRegex = /^(\d+:)?[0-5]?\d:[0-5]\d$/;
@@ -28,6 +29,8 @@ export const ScoutingSchema = z.object({
   video: z.url(),
 
   clips: z.array(ClipSchema),
+
+  references: z.array(ReferenceSchema).optional(),
 });
 
 export type Scouting = z.infer<typeof ScoutingSchema>;
