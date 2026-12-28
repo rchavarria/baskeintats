@@ -293,6 +293,7 @@ import { stat_2026_12_14_cadete_f1_g2 } from "./games/2026-12-14-stat-cadete-f1-
 import { stat_2026_12_14_junior_f1_g1 } from "./games/2026-12-14-stat-junior-f1-g1.ts";
 import { announcement_2026_12_16_fbm } from "./games/2026-12-16-convocatoria-fbm.ts";
 import { scouting_2026_12_27_catalunya_madrid } from "./games/2026-12-27-scouting-catalunya-madrid.ts";
+import { scouting_2026_12_28_madrid_aragon } from "./games/2026-12-28-scouting-madrid-aragon.ts";
 
 type EventItem =
   | Announcement
@@ -305,6 +306,7 @@ type EventItem =
 
 export function getEvents(): EventItem[] {
   const events: EventItem[] = [
+    scouting_2026_12_28_madrid_aragon,
     scouting_2026_12_27_catalunya_madrid,
     announcement_2026_12_16_fbm,
     stat_2026_12_14_junior_f1_g1,
