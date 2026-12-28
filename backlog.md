@@ -1,5 +1,6 @@
 # Backlog
 
+- en los stats de la fase, poner enlace/referencia al pdf de la fbm sobre calendario/resultados
 - apuntar timestamps de apariciones en los partidos de la sele
 - 🤸‍♂️ pasar los highlights de xbotgo a timestamps del video contra Alcorcón
 - 📹 falta video del partido oro, fase 1, j9, laso, tiene que venir de Rprz
