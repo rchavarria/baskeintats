@@ -1,6 +1,6 @@
 ---
 name: publish-event
-description: Publishes an already created event data file of type "announcement", "game", "advanced-game", "friendly-game" or "stats" by registering it in src/data/events.ts, adding it to the corresponding card/detail tests, and creating three commits (new event, make visible, tests). Use when the user has added a new announcement, game or stat file in src/data/games/ and wants it wired up, tested and committed.
+description: Publishes an already created event data file of type "announcement", "game", "advanced-game", "friendly-game", "stats" or "scouting" by registering it in src/data/events.ts, adding it to the corresponding card/detail tests, and creating three commits (new event, make visible, tests). Use when the user has added an announcement, game, stat or scouting file in src/data/games/ and wants it wired up, tested and committed.
 ---
 
 # Publish Event
@@ -18,10 +18,11 @@ Use this skill only for events whose `type` is one of:
 | `"advanced-game"` | Game         | `AdvancedGameSchema` (in `GameSchema.ts`) |
 | `"friendly-game"` | Game         | `FriendlyGameSchema` (in `GameSchema.ts`) |
 | `"stats"`         | Stat         | `StatsSchema` (in `StatsSchema.ts`)     |
+| `"scouting"`      | Scouting     | `ScoutingSchema`                        |
 
-Do **not** use it for scheduled games or scouting events.
+Do **not** use it for scheduled games.
 
-The user usually says something like "I added a new announcement/game/stat in `YYYY-MM-DD-slug.ts`".
+The user usually says something like "I added a new announcement/game/stat/scouting in `YYYY-MM-DD-slug.ts`".
 
 ## Files Involved
 
@@ -33,19 +34,22 @@ The user usually says something like "I added a new announcement/game/stat in `Y
 | Announcement detail tests | Announcement | `src/pages/AnnouncementDetailPage.test.tsx`       |
 | Game card tests           | Game         | `src/components/events/GameCard.test.tsx`         |
 | Stats card tests          | Stat         | `src/components/events/StatsCard.test.tsx`        |
+| Scouting card tests       | Scouting     | `src/components/events/ScoutingCard.test.tsx`     |
+| Scouting detail tests     | Scouting     | `src/pages/ScoutingDetailPage.test.tsx`           |
 
 ## Steps
 
 ### 1. Inspect the event file
 
 - Read `src/data/games/YYYY-MM-DD-slug.ts`
-- Read its `type` to decide whether it is an **announcement**, a **game** or a **stat** (see table above). If
+- Read its `type` to decide whether it is an **announcement**, a **game**, a **stat** or **scouting** (see table above). If
   the type is not supported, stop and tell the user
 - Note the exported constant name (e.g. `announcement_2026_12_16_fbm`, `game_2026_12_03_zentro`,
   `stat_2026_03_23_liga_plata_f2_gd`), its `season` and `date`
 - For announcements, note `announcementType`
 - For games, note the `competition` (name, category, phase, round) and the opponent team
 - For stats, note the `title` field
+- For scouting, note the `title`, video, clips and any references
 - Check `git status`: if there are other unrelated pending changes, **do not** include them in any commit
 
 ### 2. Register the event in `src/data/events.ts`
@@ -104,6 +108,14 @@ In `src/components/events/StatsCard.test.tsx` (imports use `../../data/games/...
 If no block exists for the event's season, create a new one following the same structure as the existing
 season blocks.
 
+#### Scouting
+
+In **both** `src/components/events/ScoutingCard.test.tsx` and `src/pages/ScoutingDetailPage.test.tsx`:
+
+- Add the import next to the other scouting imports, keeping chronological order
+- Add the constant directly to the existing `it.each([...])` block for real scouting data, newest first
+- Confirm the detail test covers the description, video and clips; when references are present, verify their links
+
 ### 4. Validate
 
 Run from the repository root:
@@ -118,6 +130,22 @@ Both must pass before committing. If lint fails because of formatting, run `npm 
 ### 5. Create three commits
 
 Stage only the listed files in each commit. Commit messages use a gitmoji prefix and English text.
+
+#### Emoji-safe commits in WSL
+
+Run console commands in an interactive WSL shell. When sending commands from PowerShell, avoid piping literal
+emojis through a non-UTF-8 encoding: generate the prefix inside WSL using `printf` with ASCII octal escapes.
+For example, after staging only the intended file:
+
+```powershell
+@'
+git commit -m "$(printf '\342\234\250 New scouting: Madrid vs Aragon')" -m 'Co-authored-by: Copilot App <223556219+Copilot@users.noreply.github.com>'
+'@ | wsl.exe -d Ubuntu -- bash -i
+```
+
+Use `\342\234\250` for ✨, `\360\237\232\200` for 🚀 and `\360\237\247\252` for 🧪. Apply the same
+method to each commit. If the remaining message contains non-ASCII text, ensure it is passed as UTF-8
+without changing its content. Verify the actual subjects with `git log` after committing.
 
 #### Announcements
 
@@ -194,6 +222,27 @@ Stage only the listed files in each commit. Commit messages use a gitmoji prefix
 
    ```
    🧪 Test stat
+   ```
+
+#### Scouting
+
+1. **New scouting** – only the scouting data file; use a short description based on its title:
+
+   ```
+   ✨ New scouting: Madrid vs Aragon
+   ```
+
+2. **Make it visible** – only `src/data/events.ts`:
+
+   ```
+   🚀 Make scouting visible
+   ```
+
+3. **Tests** – only `src/components/events/ScoutingCard.test.tsx` and
+   `src/pages/ScoutingDetailPage.test.tsx`:
+
+   ```
+   🧪 Test scouting: card and detail page
    ```
 
 Finally, run `git log --stat -3` and `git status --short` to confirm the three commits contain exactly the
