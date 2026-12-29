@@ -33,6 +33,11 @@ export const announcement_2026_12_16_fbm: Announcement = AnnouncementSchema.pars
 
   references: [
     {
+      type: "photo",
+      label: "Imágenes del media day, con la equipación oficial de la selección",
+      url: "https://www.flickr.com/photos/fbmadrid/55722791511/in/album-72177720337560293/",
+    },
+    {
       type: "article",
       label: "Nota de prensa de la convocatoria",
       url: "https://www.fbm.es/noticia-88-13683/selecciones-cadetes-e-infantiles-para-el-campeonato-de-espa%C3%B1a",
