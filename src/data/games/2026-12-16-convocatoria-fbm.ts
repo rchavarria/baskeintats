@@ -18,6 +18,7 @@ export const announcement_2026_12_16_fbm: Announcement = AnnouncementSchema.pars
     "Última convocatoria para preparar el Campeonato de España de Selecciones Autonómicas 2027",
     "Al menos para nosotros 😢",
     "Después de un Torneo de Ibercaja desastroso, el seleccionador decidió no seguir con nosotros",
+    "Pero aún así aparecemos como invitados",
   ],
 
   schedule: [
@@ -41,6 +42,11 @@ export const announcement_2026_12_16_fbm: Announcement = AnnouncementSchema.pars
       type: "article",
       label: "Nota de prensa de la convocatoria",
       url: "https://www.fbm.es/noticia-88-13683/selecciones-cadetes-e-infantiles-para-el-campeonato-de-espa%C3%B1a",
+    },
+    {
+      type: "article",
+      label: "Anuncio de la selección de Madrid",
+      url: "https://fbm.es/noticia-123-13669/selecci%C3%B3n-cadete-masculina-2027",
     },
     {
       type: "social-media",
