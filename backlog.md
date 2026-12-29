@@ -1,5 +1,25 @@
 # Backlog
 
+- apuntar estos timestamps en el scouting de Cataluña Vs Madrid
+  - Q1
+    - 9:26
+    - 14:07
+    - 14:47
+    - 18:17
+    - 18:29
+  - Q2
+    - 29:05
+    - 36:15
+    - 41:35
+  - Q3
+    - 1:07:20
+    - 1:07:41
+    - 1:09:39
+    - 1:10:24
+  - Q4
+    - 1:21:07
+    - 1:22:52
+    - 1:23:08
 - apuntar timestamps de apariciones en los partidos de la sele
 - 🤸‍♂️ pasar los highlights de xbotgo a timestamps del video contra Alcorcón
 - 📹 falta video del partido oro, fase 1, j9, laso, tiene que venir de Rprz
